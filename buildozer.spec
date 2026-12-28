@@ -11,6 +11,9 @@ fullscreen = 0
 android.permissions = INTERNET,SYSTEM_ALERT_WINDOW
 android.api = 33
 android.minapi = 21
+android.ndk = 25b
+android.build_tools = 34.0.0
+android.accept_sdk_license = True
 android.archs = arm64-v8a
 
 [buildozer]
